@@ -34,8 +34,8 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 | Étape | Tâche                                                             | Responsable principal | Aide apportée par | Statut  | Commits (hash courts) |
 | ----- | ----------------------------------------------------------------- | --------------------- | ----------------- | ------- | --------------------- |
-| 0     | Installation FlightPHP, layout, header, footer, chemins `/assets` | Tsiaro                | Gemini            | terminé |                       |
-| 1     | Table `categorie`, menu issu de la base                           | T.J                   |                   | terminé |                       |
+| 0     | Installation FlightPHP, layout, header, footer, chemins `/assets` | Tsiaro                | Gemini            | terminé | 2ebb1c5               |
+| 1     | Table `categorie`, menu issu de la base                           | T.J                   |                   | terminé | b6f1aca               |
 | 2     | Table `produit`, liste des produits d'une catégorie               |                       |                   |         |                       |
 | 3     | Fiche produit                                                     |                       |                   |         |                       |
 | 4     | Backoffice : ajout et liste                                       |                       |                   |         |                       |
@@ -49,12 +49,12 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 Une entrée par séance de travail et par personne. Écrire l'entrée au moment du travail.
 
-| Date                 | Début | Fin   | Auteur     | Étape                                                  | Travail réalisé                                                        | Fichiers touchés                                                              | Commit(s) | Résultat (OK, partiel, bloqué) |
-| -------------------- | ----- | ----- | ---------- | ------------------------------------------------------ | ---------------------------------------------------------------------- | ----------------------------------------------------------------------------- | --------- | ------------------------------ |
-| *Exemple* 15/12/2026 | 08:30 | 09:10 | Prénom NOM | 1                                                      | Création de `categorie`, fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d` | OK                             |
-| 15/12/2026           | 16:10 | 16:24 | T.J        | 1 |Création de `categorie`, fonction `liste_categories()                                                                        |     `sql/schema.sql`, `app/models/categorie.php`                                                                          |     b6f1aca      |             OK                       |
-|                      |       |       |            |                                                        |                                                                        |                                                                               |           |                                |
-|                      |       |       |            |                                                        |                                                                        |                                                                               |           |                                |
+| Date                 | Début | Fin   | Auteur     | Étape | Travail réalisé                                                        | Fichiers touchés                                                              | Commit(s) | Résultat (OK, partiel, bloqué) |
+| -------------------- | ----- | ----- | ---------- | ----- | ---------------------------------------------------------------------- | ----------------------------------------------------------------------------- | --------- | ------------------------------ |
+| *Exemple* 15/12/2026 | 08:30 | 09:10 | Prénom NOM | 1     | Création de `categorie`, fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d` | OK                             |
+| 15/12/2026           | 16:10 | 16:24 | T.J        | 1     | Création de `categorie`, fonction `liste_categories()                  | `sql/schema.sql`, `app/models/categorie.php`                                  | b6f1aca   | OK                             |
+|                      |       |       |            |       |                                                                        |                                                                               |           |                                |
+|                      |       |       |            |       |                                                                        |                                                                               |           |                                |
 
 ---
 
@@ -75,14 +75,14 @@ Un bloc par prompt. Copier le modèle.
 **Prompt envoyé : Flight::render('partials/header', ['categories' => $cats], 'header'); c koi le dernier argument header ?**
 
 ```text
-'header' (3e argument : mise en mémoire dans une variable de vue)
-Quand tu passes un nom ici (ex. 'header'), Flight n'affiche pas immédiatement le HTML : il capture le rendu de la vue et le stocke dans une variable de vue nommée $header (via la classe View de Flight), que tu pourras réutiliser plus tard dans une autre vue ou un layout principal.
-'header' : stocker le résultat dans la variable $header au lieu de l'afficher tout de suite.
+
 ```
 
 **Réponse de l'IA (résumé en 2 à 5 lignes) :**
 
-> ...
+> 'header' (3e argument : mise en mémoire dans une variable de vue)
+Quand tu passes un nom ici (ex. 'header'), Flight n'affiche pas immédiatement le HTML : il capture le rendu de la vue et le stocke dans une variable de vue nommée $header (via la classe View de Flight), que tu pourras réutiliser plus tard dans une autre vue ou un layout principal.
+'header' : stocker le résultat dans la variable $header au lieu de l'afficher tout de suite.
 
 **Utilisation de la réponse :** `utilisée telle quelle` / `utilisée après modification` / `rejetée`
 
