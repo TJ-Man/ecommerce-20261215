@@ -14,7 +14,7 @@
 | Date du TD                                              | 15/12/2026                                   |
 | Dépôt Git (URL)                                         | https://github.com/TJ-Man/ecommerce-20261215 |
 | Branche rendue                                          | `main`                                       |
-| Dernier commit rendu (hash)                             |                                              |
+| Dernier commit rendu (hash)                             | 15/12/2026                                   |
 | Lien vers le dépôt public ou accès donné à l'enseignant | https://github.com/TJ-Man/ecommerce-20261215 |
 
 ### Membres du groupe
