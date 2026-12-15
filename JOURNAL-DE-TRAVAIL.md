@@ -49,12 +49,12 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 Une entrée par séance de travail et par personne. Écrire l'entrée au moment du travail.
 
-| Date                 | Début | Fin   | Auteur     | Étape | Travail réalisé                                                        | Fichiers touchés                                                              | Commit(s) | Résultat (OK, partiel, bloqué) |
-| -------------------- | ----- | ----- | ---------- | ----- | ---------------------------------------------------------------------- | ----------------------------------------------------------------------------- | --------- | ------------------------------ |
-| *Exemple* 15/12/2026 | 08:30 | 09:10 | Prénom NOM | 1     | Création de `categorie`, fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d` | OK                             |
-|                      |       |       |            |       |                                                                        |                                                                               |           |                                |
-|                      |       |       |            |       |                                                                        |                                                                               |           |                                |
-|                      |       |       |            |       |                                                                        |                                                                               |           |                                |
+| Date                 | Début | Fin   | Auteur     | Étape                                                  | Travail réalisé                                                        | Fichiers touchés                                                              | Commit(s) | Résultat (OK, partiel, bloqué) |
+| -------------------- | ----- | ----- | ---------- | ------------------------------------------------------ | ---------------------------------------------------------------------- | ----------------------------------------------------------------------------- | --------- | ------------------------------ |
+| *Exemple* 15/12/2026 | 08:30 | 09:10 | Prénom NOM | 1                                                      | Création de `categorie`, fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d` | OK                             |
+| 15/12/2026           | 16:10 | 16:24 | T.J        | 1 |Création de `categorie`, fonction `liste_categories()                                                                        |     `sql/schema.sql`, `app/models/categorie.php`                                                                          |           |             OK                       |
+|                      |       |       |            |                                                        |                                                                        |                                                                               |           |                                |
+|                      |       |       |            |                                                        |                                                                        |                                                                               |           |                                |
 
 ---
 
