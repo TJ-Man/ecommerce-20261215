@@ -32,16 +32,16 @@
 
 Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `en cours`, `terminé`, `non fait`.
 
-| Étape | Tâche                                                             | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
-| ----- | ----------------------------------------------------------------- | --------------------- | ----------------- | ------ | --------------------- |
-| 0     | Installation FlightPHP, layout, header, footer, chemins `/assets` |                       |                   |        |                       |
-| 1     | Table `categorie`, menu issu de la base                           |                       |                   |        |                       |
-| 2     | Table `produit`, liste des produits d'une catégorie               |                       |                   |        |                       |
-| 3     | Fiche produit                                                     |                       |                   |        |                       |
-| 4     | Backoffice : ajout et liste                                       |                       |                   |        |                       |
-| 5     | Backoffice : modification                                         |                       |                   |        |                       |
-| 6     | Backoffice : suppression, photos multiples                        |                       |                   |        |                       |
-| 7     | CRUD catégorie, validations                                       |                       |                   |        |                       |
+| Étape | Tâche                                                             | Responsable principal | Aide apportée par | Statut  | Commits (hash courts) |
+| ----- | ----------------------------------------------------------------- | --------------------- | ----------------- | ------- | --------------------- |
+| 0     | Installation FlightPHP, layout, header, footer, chemins `/assets` | Tsiaro                | Gemini            | terminé |                       |
+| 1     | Table `categorie`, menu issu de la base                           | T.J                   |                   | terminé |                       |
+| 2     | Table `produit`, liste des produits d'une catégorie               |                       |                   |         |                       |
+| 3     | Fiche produit                                                     |                       |                   |         |                       |
+| 4     | Backoffice : ajout et liste                                       |                       |                   |         |                       |
+| 5     | Backoffice : modification                                         |                       |                   |         |                       |
+| 6     | Backoffice : suppression, photos multiples                        |                       |                   |         |                       |
+| 7     | CRUD catégorie, validations                                       |                       |                   |         |                       |
 
 ---
 
@@ -66,16 +66,18 @@ Un bloc par prompt. Copier le modèle.
 
 ### Prompt n° 1
 
-- **Date et heure :**
-- **Auteur :** Prénom NOM
-- **Outil et modèle :** (exemple : Claude Sonnet, ChatGPT, GitHub Copilot)
-- **Étape concernée :**
-- **Objectif visé :**
+- **Date et heure : 15/12/2026**
+- **Auteur :Tsiaro RAKOTONDRAVELO**
+- **Outil et modèle : Gemini**
+- **Étape concernée : etape 0 2.3**
+- **Objectif visé : connaitre les argmuents passés avec Flight::route(...)**
 
-**Prompt envoyé :**
+**Prompt envoyé : Flight::render('partials/header', ['categories' => $cats], 'header'); c koi le dernier argument header ?**
 
 ```text
-(coller ici le prompt complet)
+'header' (3e argument : mise en mémoire dans une variable de vue)
+Quand tu passes un nom ici (ex. 'header'), Flight n'affiche pas immédiatement le HTML : il capture le rendu de la vue et le stocke dans une variable de vue nommée $header (via la classe View de Flight), que tu pourras réutiliser plus tard dans une autre vue ou un layout principal.
+'header' : stocker le résultat dans la variable $header au lieu de l'afficher tout de suite.
 ```
 
 **Réponse de l'IA (résumé en 2 à 5 lignes) :**
